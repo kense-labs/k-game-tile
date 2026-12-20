@@ -1,6 +1,6 @@
 # k-game-tile
 
-K1527 · 瓦片地图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1527 · 瓦片地图 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 正交瓦片地图网格解析与校验器，核对宽*高==数据长度、瓦片编号不越界瓦片集并统计非空实体格数。
 
@@ -11,7 +11,7 @@ K1527 · 瓦片地图 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import game_tile;`：
 
 ```sh
-k add kense-labs/k-game-tile --version "^0.1.0"
+k add kense-labs/k-game-tile --version "^0.1.1"
 k lock
 k audit
 ```
