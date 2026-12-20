@@ -1,7 +1,7 @@
 namespace game_tile;
 
 import std;
-import .internal.core;
+import .internal.game_tile_core;
 
 struct TileMapInfo {
     ok:          bool = false,
@@ -27,5 +27,5 @@ fn read_map(cells: const i64[:], width: i64, height: i64, tileset_size: i64) -> 
             return TileMapInfo { ok: false, rc: 2, .. };
         }
     }
-    return TileMapInfo { ok: true, rc: 0, width: width, height: height, solid_tiles: core::count_solid(cells) };
+    return TileMapInfo { ok: true, rc: 0, width: width, height: height, solid_tiles: game_tile_core::count_solid(cells) };
 }

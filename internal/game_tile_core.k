@@ -1,4 +1,4 @@
-namespace core;
+namespace game_tile_core;
 
 import std;
 
