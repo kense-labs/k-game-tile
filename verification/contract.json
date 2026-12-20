@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 正交瓦片地图网格解析与校验器，核对宽*高==数据长度、瓦片编号不越界瓦片集并统计非空实体格数。",
+  "domain": "网格宽高、瓦片集上限与越界瓦片编号共 24 组瓦片地图验证。",
+  "mutant": [
+    "        if cells[i] < 0 || cells[i] >= tileset_size {",
+    "        if cells[i] < 0 || cells[i] > tileset_size {"
+  ]
+}
