@@ -11,14 +11,14 @@ struct TileMapInfo {
     solid_tiles: i64  = 0,
 }
 
-fn tile_diagnostic(rc: i64) -> const u8[:] {
+inline fn tile_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_map_dimensions"; }
     if rc == 2 { return "tile_id_out_of_tileset"; }
     return "unknown_error";
 }
 
-fn read_map(cells: const i64[:], width: i64, height: i64, tileset_size: i64) -> TileMapInfo {
+inline fn read_map(cells: const i64[:], width: i64, height: i64, tileset_size: i64) -> TileMapInfo {
     if width <= 0 || height <= 0 || tileset_size <= 0 || cells.len != width * height {
         return TileMapInfo { ok: false, rc: 1, .. };
     }
